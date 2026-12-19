@@ -4,6 +4,7 @@
 
 ### Cambiado
 
+- El modo usa Player Skills y Player Stats desde la configuración compartida de Refined. Se retiraron las cargas y variables de estadísticas anteriores.
 - La configuración adopta las reglas de mapas, armas y validación de
   clientes de ZoneMod 4v4 v2.9.2b y conserva las reglas propias de T1.
   El modo prescinde de la pausa automática.

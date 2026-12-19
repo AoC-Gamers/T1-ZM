@@ -15,7 +15,7 @@ Tier1 ZM se basa en ZoneMod 4v4 v2.9.2b. Sus reglas propias son:
 - Pausa manual disponible. Se omite la pausa automática.
 
 ## Instalación
-1. T1 ZM requiere el proyecto base [L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework). Descárgalo e instálalo primero.
+1. Instala [Refined](https://github.com/AoC-Gamers/L4D2-Competitive-Refined) como base. Para los avisos de jugadas y las estadísticas de ronda, conserva las entradas de Player Skills y Player Stats en `sharedplugins.cfg` y `protectedplugins.cfg`. El modo comparte ambos plugins con los demás perfiles.
 2. Genera el ZIP local con `make release` y compruébalo con `make validate-artifact`.
 3. Copia `cfg/cfgogl/t1_zm/` al directorio `left4dead2/cfg/cfgogl/` del servidor.
 4. Registra el modo según la sección de configuración y reinicia el servidor.
